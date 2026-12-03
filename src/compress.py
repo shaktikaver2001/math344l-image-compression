@@ -33,3 +33,17 @@ def predicted_error(s, k):
     s = np.asarray(s, dtype=float)
     total = np.sum(s**2)
     return np.sqrt(np.sum(s[k:]**2) / total) if total else 0.0
+
+
+def k_for_error(s, target):
+    """Smallest positive rank with predicted relative error <= target."""
+    s = np.asarray(s, dtype=float)
+    if s.ndim != 1 or len(s) == 0 or not np.isfinite(s).all() or np.any(s < 0):
+        raise ValueError("s must be a nonempty finite nonnegative spectrum")
+    if np.any(np.diff(s) > 0):
+        raise ValueError("singular values must be in descending order")
+    if not np.isfinite(target) or not 0 <= target <= 1:
+        raise ValueError("target must be between 0 and 1")
+    for k in range(1, len(s) + 1):
+        if predicted_error(s, k) <= target:
+            return k
