@@ -73,6 +73,10 @@ All five notebooks were checked in fresh local kernels: 49 code cells completed 
 - C. Eckart and G. Young (1936), *The approximation of one matrix by another of lower rank*, Psychometrika 1, 211–218.
 - Course instructions: [Milestone 4](https://drive.google.com/file/d/1UaxsbDHZ-_jp0wyu8QxWKCojAS9lOZdL/view) and [Milestone 5](https://drive.google.com/file/d/1evV5EWWIhhsZQNlmbYXWvYumnORLfA_I/view).
 
+## Use of AI tools
+
+I used OpenAI Codex to help me understand the questions, revise the code and explanations, and double-check the calculations and notebook results.
+
 ## About
 
 Shakti Kaver — MATH 344L, University of South Carolina, Fall 2026.
