@@ -62,7 +62,13 @@ Open a notebook, click **Open in Colab**, and choose **Runtime → Run all**. Se
 
 For a downloaded copy, install `requirements.txt`, install Jupyter if needed, and open the notebooks from the extracted project. Scientific packages are pinned to versions used for local verification.
 
-All five notebooks were checked in fresh local kernels: 49 code cells completed without errors. Notebook 04 includes a hindsight discussion rather than a prediction recorded before the experiment. The outside-person stranger test has not yet been completed.
+All five notebooks were checked in fresh local kernels: 49 code cells completed without errors. Notebook 04 includes a hindsight discussion rather than a prediction recorded before the experiment. The independent notebook-run portion of the stranger test has not yet been confirmed.
+
+## Feedback on the README
+
+The following reader feedback was reported:
+
+> After reading the README, I learnt that an image can use fewer stored values while remaining recognisable. At rank 20, the dog image uses around 12.4 times fewer values with around 12.5% error. I struggled to understand why storing fewer values could still increase memory usage, since the SVD values require more bytes than the original pixels.
 
 ## Data and references
 
